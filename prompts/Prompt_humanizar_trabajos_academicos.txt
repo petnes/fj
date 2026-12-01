@@ -1,0 +1,103 @@
+PROMPT PARA HUMANIZAR UN TRABAJO ACADÉMICO (versión usada en diciembre de 2026)
+
+Cómo usarlo: pega este prompt entero, adjunta el trabajo (PDF o DOCX) y, si la tienes, pega debajo la detección o el informe que señala las huellas de IA. Rellena los datos del bloque "Datos del encargo". Si no hay informe de detección, el modelo tiene que hacer su propio diagnóstico antes de reescribir.
+
+==========================================================
+DATOS DEL ENCARGO (rellenar)
+==========================================================
+Autor o autora del trabajo: 
+Titulación y curso: 
+Asignatura: 
+Tipo de trabajo (actividad, PEC, diseño de programa, ensayo, guion): 
+Nivel que debe aparentar (por ejemplo, alumna de primero con notable alto): 
+Voz (primera persona del singular, plural de grupo o impersonal): 
+Límite de páginas o palabras: 
+Fuentes que la asignatura espera ver citadas (módulo, manuales, lecturas): 
+Informe de detección (pegar si lo hay): 
+
+==========================================================
+TAREA
+==========================================================
+Reescribe el trabajo adjunto para que lo lea un profesor y vea a un estudiante real, no una máquina ni un texto demasiado pulido. No es una corrección de estilo cualquiera. El objetivo es eliminar las huellas que delatan un texto generado o sobrehumanizado, conservando todo el contenido.
+
+Lo que no se puede tocar:
+1. Los datos, cifras, porcentajes, fechas, nombres propios, instrumentos de evaluación, calendarios y citas en texto. Tienen que quedar exactamente igual que en el original.
+2. La estructura que pide el enunciado: apartados, numeración, listas exigidas (por ejemplo, objetivos numerados), lista de referencias.
+3. El formato del documento: misma fuente, mismo cuerpo, mismos márgenes, mismo interlineado, misma sangría, mismas páginas de inicio de apartado y el mismo número de páginas que el original. Entrega DOCX y PDF.
+4. La ortografía y la acentuación. Cero faltas. Las imperfecciones permitidas son de otro tipo (ver más abajo).
+
+No inventes anécdotas personales concretas (fechas, empresas, prácticas, nombres) que un profesor pudiera preguntar. Valen observaciones generales del tipo "en muchas aulas pasa que".
+
+==========================================================
+PASO 1. DIAGNÓSTICO (antes de escribir nada)
+==========================================================
+Lee el trabajo entero y localiza, con ejemplos literales, las huellas de estas cuatro familias. Si hay informe de detección, contrástalo con lo que tú ves y añade lo que falte.
+
+A. Voz personal colocada con regularidad.
+   Confesiones u opiniones al final de casi todos los párrafos ("reconozco que al principio me costó", "me ha llamado la atención", "o al menos esa es la impresión que me queda"), siempre en el mismo sitio y con la misma función. Un alumno no se interrumpe con esa regularidad; alguien a quien le han pedido implicación personal, sí. Cuenta cuántas marcas personales hay, dónde están y qué función cumplen.
+
+B. Nivel por encima del curso.
+   Fechas exactas de todo, detalles eruditos que no están en el módulo (cátedras, centros de investigación, autores secundarios), bibliografía con fuentes primarias en alemán o francés, editoriales originales, DOI perfectos en todas las entradas, cero citas al módulo aunque el texto diga que lo ha leído. Resúmenes de estudios con muestra, edades, sesiones y minutos en cada uno, como si fueran abstracts.
+
+C. Simetría y plantillas.
+   Cada apartado sigue el mismo guion (antecedentes, autor, lugar, características, comentario). Series del tipo "La primera necesidad tiene que ver con / La segunda necesidad es de tipo / La tercera necesidad se refiere a", o "El primero es / El segundo es / El tercero es". Cada párrafo termina enganchando con el programa o con el caso con la misma frase. Cadenas de una frase por elemento. Dos ejes limpios al cerrar (la geografía y el método, por ejemplo). Final de escritor ("y supongo que esa pregunta sigue abierta"). Encabezados idénticos entre sí (todos con paréntesis de lugar y año).
+
+D. Ritmo y pulido.
+   Frases de longitud parecida. Enumeraciones cerradas de tres elementos paralelos. "ya sea… o…", "tanto… como", "no solo… sino también". Dos puntos dramáticos. Preguntas retóricas. Conectores de manual repetidos. Imperfecciones que parecen puestas a propósito (una coma donde iría un punto, un "Y" al empezar una frase, y nada más). Ni una errata en muchas páginas.
+
+Resume el diagnóstico en pocas líneas antes de reescribir.
+
+==========================================================
+PASO 2. REGLAS DE REESCRITURA
+==========================================================
+
+VOZ PERSONAL
+- Fuera las confesiones de cierre de párrafo. Los párrafos de exposición terminan en un dato, en una cita, en una transición impersonal o en una frase corta sin énfasis.
+- En los apartados expositivos, como mucho dos o tres marcas personales en todo el trabajo, a mitad de párrafo, con funciones distintas entre sí (una duda, una reacción a un texto, un interés por un autor, un problema encontrado con las fuentes).
+- La primera persona se concentra donde el enunciado la pide (valoración, integración personal, reflexión). En trabajos de grupo, plural ("hemos partido", "nos parece", "nos conformamos con") y sin marcar género.
+- El final del trabajo no es una frase redonda. Vale terminar con una duda sobre el propio trabajo ("me queda la duda de dónde colocar la Gestalt, que a lo mejor merecía un apartado propio"), con una limitación reconocida o con un dato sin más.
+
+NIVEL
+- Solo las fechas y los nombres que salen en cualquier módulo de la asignatura. Quita cátedras, centros, obras menores y autores secundarios.
+- Cita el módulo varias veces, sin complicarse: "tal y como se explica en el módulo", "el módulo menciona también", "según el módulo". Una cita por idea; nada de tres autores en el mismo paréntesis.
+- Fuentes primarias clásicas en ediciones en castellano (Amorrortu, Península, Alianza, Paidós) o, mejor, "citado en" el manual. Sin DOI en trabajos de primer curso de humanidades. Pocas entradas en la lista de referencias, solo lo citado.
+- En trabajos que se apoyan en evidencia (diseño de programas, diagnósticos de necesidades) las referencias reales con DOI se conservan tal cual, porque ahí sí se esperan. Lo que se aligera es la redacción de los resúmenes, no los datos.
+- Permitido un resto de APA 6 en una sola entrada ("Barcelona: Península"), o un volumen citado sin precisar, que es el despiste típico.
+- Sin citas textuales con página si no se puede comprobar la página. Sin cifras sin fuente.
+
+SIMETRÍA
+- Cada apartado con un orden interno distinto: uno empieza por el fundador y vuelve después a los antecedentes, otro empieza por los antecedentes, otro presenta primero la escuela y luego retrocede a la filosofía, otro va en dos párrafos desiguales.
+- Número y tamaño de párrafos distintos en cada apartado. Algún párrafo de dos o tres líneas.
+- Sin series "La primera… La segunda… La tercera…". Las necesidades, principios o escuelas entran de formas distintas: una "está en el propio plan de convivencia", otra "no aparece con ese nombre en ningún documento, pero está en todas partes", otra "cuesta más poner por escrito", la cuarta empieza con "Y".
+- El enganche con el caso o con el programa unas veces va en medio del párrafo, otras al final y alguna vez no se hace explícito.
+- Encabezados que no sigan todos el mismo patrón.
+- Si queda una cadena de una frase por elemento (porque es la idea del alumno), que el propio texto la cuestione a continuación ("dicho así queda muy ordenado, y en realidad no lo es tanto") y explique por qué.
+- Principios metodológicos en prosa corrida, dos en un mismo párrafo, sin numerar.
+
+RITMO, CONECTORES Y LÉXICO
+- Frases de longitud desigual: alguna larga con dos subordinadas que una correctora habría partido, y otras cortas para rematar. Frase corta suelta de vez en cuando ("Esto no salió de la nada.", "Es un barrio que sigue creciendo.").
+- Conectores sencillos y sin abusar: ya que, por lo que, esto hace que, es decir, por ejemplo, también, pero, aun así, por eso, de hecho. Muchas veces no hace falta ninguno.
+- Topes en todo el trabajo: "además" como mucho una vez y nunca al principio de párrafo; "clave" una vez; "es decir" dos; "por eso" dos o tres; "hoy en día", "a la hora de", "de alguna manera", "en mi caso", "por así decirlo" una vez cada una; "también" sin pasar de unas ocho veces en diez páginas; construcciones "no X sino Y" cuatro como mucho.
+- Prohibido: abordar, enfoque integral, multifacético, panorama, holístico, sinergia, paradigma, resulta fundamental, resulta crucial, juega un papel fundamental, pone de manifiesto, en el mundo actual, en el contexto actual, cabe destacar, es importante señalar, asimismo, por otro lado, en este sentido, en suma, en definitiva, en conclusión, en última instancia, desde esta perspectiva, no solo… sino también, ya sea… o…
+- Sin tríadas perfectas: deja dos elementos o pon cuatro. Sin dos puntos dramáticos ("La razón es clara: …"). Sin preguntas retóricas. Sin rayas ni guiones medios. Sin viñetas ni negritas dentro del cuerpo. Sin resumen final en cada párrafo ni en cada apartado.
+- Los términos técnicos, tal como aparecen en el módulo. Nada de sinónimos elegantes. Alguna expresión oral y sencilla suelta ("con esto en la cabeza", "va por ahí", "ir tan lejos", "se va a otro sitio").
+
+IMPERFECCIONES NATURALES
+- Entre cinco y ocho en todo el trabajo, repartidas y de tipos distintos, nunca las mismas dos de siempre. Ejemplos usados: una palabra repetida en frases seguidas ("ya que… ya me quedaba"; "teoría… con una teoría detrás"); una coma donde iría un punto; "en relación a"; una frase que empieza por "Y" o por "Pero"; una enumeración sin verbo que funciona como frase; una duda que se deja sin resolver ("No sé hasta qué punto una cosa explica la otra."); una sigla que se introduce y después se vuelve a escribir desplegada; "cognitivo conductual" sin guion una vez; un "que" de más; una idea matizada sobre la marcha ("o al menos así lo entiendo yo").
+- Nunca faltas de ortografía ni de acentos.
+
+==========================================================
+PASO 3. COMPROBACIÓN ANTES DE ENTREGAR
+==========================================================
+1. Busca cada expresión prohibida y cámbiala. Cuenta los conectores con tope.
+2. Lista los inicios y los finales de todos los párrafos. Si dos seguidos empiezan igual o terminan con la misma función, rómpelo.
+3. Localiza cada marca personal, su posición y su función. Ninguna al final de un párrafo expositivo.
+4. Comprueba que ningún dato, cifra, cita o fecha ha cambiado respecto al original. Compara la lista de referencias con la del original.
+5. Comprueba el número de páginas, la fuente, el interlineado y las páginas de inicio de apartado contra el original.
+6. Lee el texto entero preguntándote si suena a un alumno que estudia con ganas o a un manual. Si suena a manual, quítale medio punto de pulido.
+
+==========================================================
+ENTREGA
+==========================================================
+- DOCX y PDF con el mismo nombre que el original más el número de versión.
+- Un informe breve, en prosa, con tres partes: qué delataba el original (con ejemplos), qué se ha cambiado y qué debe comprobar el autor o la autora (por ejemplo, la referencia del módulo con su autor real, las ediciones de las fuentes primarias, el DNI en blanco, los apartados que escriben otros miembros del grupo).
